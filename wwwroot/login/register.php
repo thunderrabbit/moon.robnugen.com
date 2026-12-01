@@ -85,10 +85,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // to trim() or password_hash(), which would throw.
     $username = $_POST['username'] ?? '';
     $username = is_string($username) ? trim($username) : '';
-    $password = $_POST['pass'] ?? '';
-    $password = is_string($password) ? $password : '';
-    $password_confirm = $_POST['pass_verify'] ?? '';
-    $password_confirm = is_string($password_confirm) ? $password_confirm : '';
+    $password = \Input\PasswordField::read($_POST, 'pass');
+    $password_confirm = \Input\PasswordField::read($_POST, 'pass_verify');
 
     // Validate input
     $errors = [];
