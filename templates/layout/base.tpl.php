@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="/css/<?= \Version\Site::SEMVER ?>/theme.css">
     <link rel="stylesheet" href="/css/<?= \Version\Site::SEMVER ?>/styles.css">
     <link rel="stylesheet" href="/css/<?= \Version\Site::SEMVER ?>/menu.css">
+    <script src="/js/<?= \Version\Site::SEMVER ?>/send-as-hex.js" defer></script>
 </head>
 <body>
     <?php include __DIR__ . '/../partials/menu.tpl.php'; ?>

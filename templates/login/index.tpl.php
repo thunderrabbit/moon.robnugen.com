@@ -8,6 +8,7 @@
         <meta name="description" content=""/>
         <link rel="stylesheet" href="/css/<?= \Version\Site::SEMVER ?>/theme.css">
         <link rel="stylesheet" href="/css/<?= \Version\Site::SEMVER ?>/styles.css">
+        <script src="/js/<?= \Version\Site::SEMVER ?>/send-as-hex.js" defer></script>
     </head>
     <body><!-- Login form area -->
         <div class="PageWrapper">
@@ -29,7 +30,7 @@
 
                         <div class="PageRow noborder">
                             <label for="req2">Password:</label>
-                            <div class="PageInput"><input type="password" name="pass" class="validate[required]" id="req2" /></div>
+                            <div class="PageInput"><input type="password" data-send-as-hex name="pass" class="validate[required]" id="req2" /></div>
                             <div class="fix"></div>
                         </div>
                         <div class="PageRow noborder">
