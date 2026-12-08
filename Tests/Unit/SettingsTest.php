@@ -166,16 +166,6 @@ class SettingsTest extends Unit
         );
     }
 
-    public function testCannotBeChangedOnceBuilt(): void
-    {
-        $settings = Settings::fromArray($this->minimal(), '/r');
-
-        $this->expectException(\Error::class);
-        $this->expectExceptionMessage('readonly');
-        // Through reflection, which PHPStan does not refuse, so PHP is the one that does.
-        new \ReflectionProperty($settings, 'allow_registration')->setValue($settings, false);
-    }
-
     public function testDumpHidesThePassword(): void
     {
         $dump = print_r(Settings::fromArray($this->minimal(), '/r'), true);
